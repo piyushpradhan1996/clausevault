@@ -1,0 +1,308 @@
+:root {
+  color: #17202a;
+  background: #f5f7fa;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 8px 0 22px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.76rem;
+  color: #5f6f86;
+  font-weight: 700;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 2.2rem;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.subtitle {
+  max-width: 720px;
+  color: #5d6878;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+button,
+.actions a {
+  border: 1px solid #c7d0dc;
+  background: #ffffff;
+  color: #17202a;
+  border-radius: 6px;
+  padding: 9px 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button.active,
+.primary {
+  background: #183247;
+  border-color: #183247;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(360px, 0.75fr) minmax(0, 1.25fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.panel {
+  border: 1px solid #d5dce6;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 10px 24px rgba(39, 53, 71, 0.04);
+}
+
+.input-panel {
+  position: sticky;
+  top: 16px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+form,
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  color: #364250;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: #17202a;
+  background: white;
+}
+
+textarea {
+  min-height: 390px;
+  resize: vertical;
+}
+
+.field-grid,
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.results {
+  display: grid;
+  gap: 14px;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.metrics div {
+  border: 1px solid #e1e7f0;
+  border-radius: 6px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.metrics strong {
+  display: block;
+  font-size: 1.6rem;
+}
+
+.metrics span,
+small {
+  color: #64748b;
+}
+
+.row-card,
+.compact,
+.history-row,
+.answer {
+  border: 1px solid #dbe3ec;
+  border-radius: 6px;
+  background: #fbfcfe;
+  padding: 12px;
+}
+
+.row-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.row-card p,
+.compact p {
+  margin-bottom: 6px;
+  color: #3d4654;
+}
+
+.pill {
+  height: fit-content;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.high {
+  background: #ffe4e6;
+  color: #9f1239;
+}
+
+.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status {
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-weight: 700;
+}
+
+.ok {
+  background: #e8f7ee;
+  color: #166534;
+}
+
+.warn,
+.notice {
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.notice {
+  border: 1px solid #fed7aa;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.history-list {
+  display: grid;
+  gap: 10px;
+}
+
+.history-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.history-row strong,
+.history-row small {
+  display: block;
+}
+
+.ask-form {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.empty-state,
+.empty {
+  color: #64748b;
+}
+
+@media (max-width: 980px) {
+  main {
+    padding: 16px;
+  }
+
+  .app-header,
+  .layout,
+  .field-grid,
+  .two-col,
+  .metrics {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .input-panel {
+    position: static;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav button {
+    flex: 1;
+  }
+}
+
